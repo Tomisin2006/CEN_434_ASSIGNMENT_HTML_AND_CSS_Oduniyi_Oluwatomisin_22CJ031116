@@ -1,0 +1,162 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f5ef; 
+  color: #3d3d3d;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+.commerce-header {
+  background-color: #f1e3d3;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 3px solid #e2cfc3;
+}
+.store-title {
+  font-size: 2.2rem;
+  color: #704214;
+}
+
+.store-tagline {
+  color: #5b4636;
+  font-size: 1.1rem;
+}
+.navbar {
+  background-color: #e8d8c3;
+  padding: 1rem;
+  text-align: center;
+}
+
+.nav-title {
+  color: #704214;
+  font-size: 1.3rem;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.nav-list li {
+  display: inline-block;
+  margin: 0 1rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #704214;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #a05b2b;
+}
+
+
+.product-section {
+  padding: 2rem 6%;
+  background-color: #fffaf5;
+  margin: 2rem auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(112, 66, 20, 0.05);
+}
+
+.section-title {
+  color: #704214;
+  border-bottom: 2px solid #e2cfc3;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+.product-card {
+  background: #fff;
+  border: 1px solid #f0e3d1;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(160, 91, 43, 0.1);
+}
+
+.product-image {
+  border-radius: 10px;
+  width: 200px;
+  height: auto;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-name {
+  color: #5b4636;
+  margin: 0.3rem 0;
+}
+
+.product-description {
+  margin: 0.3rem 0;
+  color: #3d3d3d;
+}
+
+.product-price {
+  margin: 0.5rem 0;
+  font-weight: 600;
+  color: #704214;
+}
+
+.buy-button {
+  background-color: #a05b2b;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+
+}
+
+.buy-button:hover {
+  background-color: #8a4e24;
+}
+.site-footer {
+  background-color: #f1e3d3;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  border-top: 3px solid #e2cfc3;
+  color: #5b4636;
+}
+
+.footer-link {
+  color: #704214;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  color: #a05b2b;
+}
+@media (max-width: 768px) {
+  .product-card {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .product-image {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .nav-list li {
+    display: block;
+    margin: 0.5rem 0;
+  }
+}

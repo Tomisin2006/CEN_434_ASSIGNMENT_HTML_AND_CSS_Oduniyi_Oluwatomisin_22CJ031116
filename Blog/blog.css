@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #F9F6F1;
+  color: #2A3C55;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+.blog-header {
+  background-color: #D6B8A1;
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: #2A3C55;
+}
+.site-title {
+  font-family: 'Merriweather', serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.3rem;
+}
+.site-subtitle {
+  font-style: italic;
+  font-size: 1.1rem;
+}
+.blog-post {
+  background-color: #FFFFFF;
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.post-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.post-title {
+  font-family: 'Merriweather', serif;
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+.post-author, .post-date {
+  color: #555;
+  font-size: 0.95rem;
+}
+.post-section {
+  margin-top: 2rem;
+}
+.section-title {
+  font-family: 'Merriweather', serif;
+  font-size: 1.5rem;
+  color: #2A3C55;
+  margin-bottom: 0.5rem;
+}
+.section-list {
+  margin-left: 2rem;
+}
+.post-section p {
+  text-align: justify;
+  margin: 1rem 0;
+}
+.post-image {
+  display: block;
+  max-width: 100%;
+  margin: 1.5rem auto;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.post-quote {
+  background-color: #F7EDE2;
+  border-left: 5px solid #F57C5F;
+  font-style: italic;
+  color: #2A3C55;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 6px;
+  text-align: center;
+}
+.post-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #D6B8A1;
+  text-align: center;
+  color: #555;
+  font-size: 0.95rem;
+}
+a {
+  color: #F57C5F;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.site-footer {
+  background-color: #2A3C55;
+  color: #F9F6F1;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.95rem;
+}
+.author-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;         
+  object-fit: cover;          
+  border: 4px solid #fff;     
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+  margin-bottom: 15px;       
+}
+
+@media (max-width: 768px) {
+  .site-title { font-size: 2rem; }
+  .blog-post { margin: 1rem; padding: 1.2rem; }
+  .section-title { font-size: 1.3rem; }
+}
